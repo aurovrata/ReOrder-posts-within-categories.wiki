@@ -1,4 +1,5 @@
 Q : By what parameter Post are sorted?
+
 A : If using manual sorting, then the plugin stores the sort index in a separate table on which a MySQL JOIN is added when querying this term's posts.
 
 I would like to display order id on my post, how could i do it? 
